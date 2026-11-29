@@ -1,6 +1,6 @@
 # BotGhost Math Syntax
 
-These functions are undocumented by BotGhost. The account owner confirmed them by probing the variable directly.
+These functions are undocumented by BotGhost. I've confirmed they work by probing the variable directly.
 
 All of these go inside a BotGhost math variable. The three names do the same job:
 
