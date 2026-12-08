@@ -1,15 +1,22 @@
 # BotGhost Studio changelog
 
+## 0.6.1
+### Changed
+- The full-screen body and response popups now use the same size as the compressed tree editor.
+
+### Removed
+- The Full screen / Restore resize button on dialogs, which 0.6.0 had added.
+
 ## 0.6.0
 ### Fixed
 - Unfolding an object no longer unfolds the objects folded inside it. This applies to the gutter arrow, the `⋯ N lines` placeholder and the unfold-at-cursor shortcut. Expand all / Collapse all are unchanged.
 
 ### New
-- **Full screen** button on the request body editor and the response viewer. It opens the editor in a popup at about 98% of the window.
+- **Full screen** button on the request body editor and the response viewer. It opens the editor in a popup, the same kind as the compressed tree editor.
   - The body popup has Format, Minify, Expand all, Collapse all, Copy, a path bar with Copy path, and a lint status.
   - **Done** (or Esc) applies your edits to the request body. **Discard changes** drops them.
   - The response popup is read-only.
-- Full screen / Restore toggle in the header of every wide dialog, including the compressed tree editor.
+- Full screen / Restore toggle in the header of every wide dialog (removed in 0.6.1).
 
 ## 0.5.0
 ### New
